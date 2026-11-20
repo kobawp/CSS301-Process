@@ -42,25 +42,7 @@ As you prepare to transition from academics to a professional engineering enviro
 
 ```
 
-+-----------------------------------+ +-----------------------------------+
-
-| 1. Core Coursework & Electives | --> | 2. EDA & PCB Certification |
-
-| (Circuit Analysis & Layout Base) | | (Altium/KiCad & Training) |
-
-+-----------------------------------+ +-----------------------------------+
-
-|
-
-v
-
-+-----------------------------------+ +-----------------------------------+
-
-| 4. Resume Optimization & Review | <-- | 3. Portfolio & Personal Projects |
-
-| (Templates & Tips) | | |
-
-+-----------------------------------+ +-----------------------------------+
+temp
 
 ```
 
