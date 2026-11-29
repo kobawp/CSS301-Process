@@ -1,139 +1,71 @@
 ![Printed Circuit Board Layout](https://www.nutsvolts.com/uploads/articles/NV_1104_Johnson_large.jpg)
-
 <sub>© Image from Nuts & Volts Magazine ("NV_1104_Johnson_large", Nov. 2004)</sub>
 
+# Graduation Learning Plan: Becoming an Entry-Level PCB Design Engineer
 
-
-# Graduation Learning Plan: Becoming a successful Entry-Level PCB Design Engineer
-
-
-
-**Prepared for:** Husky students pursuing a job as an Entry-Level PCB Design Engineer
-
-**Prepared by:** Kobe Huynh
-
-**Date:** 11/19/26
-
-
+**Prepared for:** Husky student pursuing a job as an Entry-Level PCB Design Engineer  
+**Prepared by:** Kobe Huynh  
+**Date:** November 28, 2026  
 
 ## Table of Contents
-
-[Purpose](#purpose)
-[Complete Core Electrical Engineering Coursework and Electives](#complete-core-electrical-engineering-coursework-and-electives)
-[Learn PCB Designing Software](#learn-pcb-designing-software)
-[Optimally Improve your Resume](#optimally-improve-your-resume)
-
+- [Purpose](#purpose)
+- [Selecting Upper-Division Electrical Engineering Electives](#selecting-upper-division-electrical-engineering-electives)
+- [Mastering PCB Design Software](#mastering-pcb-design-software)
+- [Building a Version-Controlled Hardware Portfolio](#building-a-version-controlled-hardware-portfolio)
+- [Optimizing Your Engineering Resume](#optimizing-your-engineering-resume)
+- [References](#references)
 
 ---
-
-
 
 ## Purpose
 
-
-
-As you prepare to transition from academics to a professional engineering environment, designing printed circuit boards requires skills using specific software tools and industry standards. Figure 1 shows a visual progression that is reccomended to successfully transition from a academic weapon to an entry-level PCB designer.
-
-
-
-**Figure 1: Flowchart showing reccomended progression for PCB Design Engineering**
-
-
-
-```
-
-temp
-
-```
-
-
-
-Source: (Temporary Self-created flowchart, will create a better visual)
-
-
+Landing an entry-level Printed Circuit Board (PCB) design role takes more than passing standard electrical engineering classes, because hiring managers expect hands-on layout experience and familiarity with manufacturing workflows before graduation. Following these best practices helps you build real hardware skills alongside your UW Bothell coursework so you graduate ready to compete for entry-level board design positions. This plan walks through timing your upper-division electives, learning Electronic Design Automation (EDA) tools, documenting personal board projects, and tailoring your resume for hardware recruiters.
 
 ---
 
+## Selecting Upper-Division Electrical Engineering Electives
 
+UW Bothell offers specialized upper-division electives in embedded systems, power electronics, and radio-frequency design only once per academic year, and each relies on specific junior-level prerequisites[^1]. Hardware engineering teams look for graduates who understand switching power supplies, high-speed signal routing, and microcontroller interfacing rather than basic circuit theory alone.
 
-## Complete Core Electrical Engineering Coursework and Electives
+Map out quarter-specific electives two to three quarters ahead to avoid missing single-quarter offerings. For example, finishing B EE 332 and B EE 361 during junior year unlocks fall- or winter-only courses like B EE 425 (Microprocessor System Design) and B EE 454 (Power Electronics)[^1], which teach the voltage regulation and signal integrity concepts used on real multi-layer boards.
 
+Figure 1 maps out the multi-quarter prerequisite chain for these limited-offering UWB electives alongside your software and hardware build milestones so you can schedule classes without delaying your senior capstone.
 
-
-**Why This Matters:** Understanding circuit theory and digital systems gives you the background knowledge needed to design Printed Circuit Board (PCB) hardware safely and efficiently. Without a solid grasp of how signals and power behave on a physical board, layouts often run into noise, interference, or timing issues during testing.
-
-
-
-**Best Practices:**
-
-**Take Core Circuit Courses Early:** Complete **B EE 331** and **B EE 332** (Devices and Circuits) before your senior year so you understand how analog components and power circuits behave in real hardware.
-**Learn Digital Logic Design:** Enroll in **B EE 271** (Digital Circuits and Systems) to build a foundation in digital timing, logic levels, and microcontroller interfacing.
-**Understand Signal and Power Integrity:** Take **B EE 361** (Applied Electromagnetics) to learn how high-frequency signals travel across copper traces and how to prevent electromagnetic interference (EMI) on multi-layer boards.
-**Map Out Prerequisites Ahead of Time:** Plan your UWB elective schedule at least two or three quarters in advance so class availability does not delay your senior capstone project.
-
+**Figure 1: UWB Elective Prerequisite Sequence and PCB Milestone Schedule**
+![UWB Elective Prerequisite Sequence and PCB Milestone Schedule](uwb-pcb-gantt-chart.png)
 
 ---
 
+## Mastering PCB Design Software
 
+Engineering teams use EDA software to turn circuit schematics into verified manufacturing files, and most job descriptions filter applicants by specific tool experience. Companies expect entry-level designers to handle schematic capture, footprint creation, and Design Rule Checks (DRC) without needing basic software training on the job.
 
-## Learn PCB Designing Software
-
-
-
-**Why This Matters:** Moving from classroom circuit theory to real-world hardware requires hands-on skills with Electronic Design Automation (EDA) software[cite: 1]. Entry-level PCB design roles expect you to know how to build schematics, place components, run Design Rule Checks (DRC), and export manufacturing files[cite: 1].
-
-
-
-**Best Practices:**
-
-**Follow Guided EDA Tutorials:** Work through structured training—such as the [LearnTube KiCad PCB Design Course](https://learntube.ai/learn/course/pcb-design-using-kicad)[cite: 2]—to learn component placement, ground planes, and trace routing rules before ordering your first board.
-**Practice with Industry-Standard Tools:** Start with free software like KiCad to learn the basics of schematic capture and board layout, then practice in Altium Designer since many hardware companies list it in entry-level job postings[cite: 1].
-**Track Your Projects on GitHub:** Dedicate free time to building personal hardware projects and upload your schematic revisions, layout files, and Bill of Materials (BOM) to GitHub to show employers how you manage design changes.
-**Earn a Design Certification:** Complete an entry-level credential, such as an Altium certification or IPC Certified Interconnect Designer (CID) training, to prove your layout skills to recruiters[cite: 1].
-
-
-
+Complete structured EDA training modules to build fluency in both open-source and commercial layout tools. For instance, working through the [LearnTube KiCad PCB Design Course](https://learntube.ai/learn/course/pcb-design-using-kicad)[^2] builds strong schematic-to-layout habits, while practicing in Altium Designer gives you experience with the multi-layer routing and Gerber export workflows common in industry.
 
 ---
 
+## Building a Version-Controlled Hardware Portfolio
 
+Hiring managers evaluate entry-level hardware applicants by looking at completed board designs instead of relying only on class lists. Public repositories that track schematic revisions, layout choices, and Bill of Materials (BOM) updates show recruiters that you follow professional revision control and hardware debugging habits.
 
-## Optimally Improve Your Resume
-
-
-
-**Why This Matters:** Clearly showing your hardware skills on a resume is critical for getting past automated resume screeners and catching a recruiter's attention[cite: 3]. Listing class names alone rarely stands out unless you highlight the actual boards and tools you worked with[cite: 3].
-
-
-
-**Best Practices:**
-
-**Use a Clean Engineering Format:** Follow the layout and formatting guidelines from the [r/EngineeringResumes Wiki](https://www.reddit.com/r/EngineeringResumes/wiki/index/)[cite: 3] to keep your resume easy to scan for both hiring managers and Applicant Tracking Systems (ATS).
-**Focus on Project Results:** Write bullet points that explain what you built, the tools you used, and specific technical details—such as board layer count, voltage rails, or successful hardware testing[cite: 3].
-**List Hardware Tools and Lab Skills:** Include a dedicated skills section featuring your EDA software (KiCad, Altium Designer, LTspice) alongside hands-on lab equipment like oscilloscopes and logic analyzers[cite: 1, 3].
-**Link Your Portfolio:** Add a direct link to your GitHub repositories in your resume header so interviewers can view your schematics, layout files, and 3D board renders[cite: 3].
-
-
-
+Publish complete personal PCB projects on GitHub to show end-to-end board development. For example, uploading source schematics, 3D board renders, DRC logs, and oscilloscope test results for a custom two- or four-layer microcontroller board gives interviewers concrete proof of your layout skills.
 
 ---
 
+## Optimizing Your Engineering Resume
 
+Technical recruiters and Applicant Tracking Systems (ATS) scan resumes for specific hardware metrics, EDA software names, and lab testing skills rather than generic course titles. Dense paragraphs or vague class summaries hide your hands-on layout work during initial resume screening.
+
+Format your resume using a clean, single-column technical layout that highlights measurable hardware results. For instance, following the [r/EngineeringResumes Wiki](https://www.reddit.com/r/EngineeringResumes/wiki/index/)[^3] guidelines helps present specific project details—such as layer counts, voltage rails, and impedance targets—alongside dedicated listings for KiCad, Altium Designer, and lab equipment like oscilloscopes.
+
+---
 
 ## References
 
+[^1]: University of Washington Bothell, "Electrical Engineering Course Descriptions," *UW.edu*, n.d. [Online]. Available: https://www.uwb.edu/stem/undergraduate/majors/bsee/courses. [Accessed Nov. 28, 2026].
 
+[^2]: LearnTube, "PCB Design Using KiCad," *Learntube.ai*, n.d. [Online]. Available: https://learntube.ai/learn/course/pcb-design-using-kicad. [Accessed Nov. 28, 2026].
 
-[1] University of Washington Bothell, "Electrical Engineering Course Descriptions," *UW.edu*, n.d. [Online]. Available: https://www.uwb.edu/stem/undergraduate/majors/bsee/courses. [Accessed Nov. 19, 2026].
+[^3]: r/EngineeringResumes Community, "Engineering Resumes Wiki," *Reddit.com*, n.d. [Online]. Available: https://www.reddit.com/r/EngineeringResumes/wiki/index/. [Accessed Nov. 28, 2026].
 
-
-
-[2] LearnTube, "PCB Design Using KiCad," *Learntube.ai*, n.d. [Online]. Available: https://learntube.ai/learn/course/pcb-design-using-kicad. [Accessed Nov. 19, 2026].
-
-
-
-[3] r/EngineeringResumes Community, "Engineering Resumes Wiki," *Reddit.com*, n.d. [Online]. Available: https://www.reddit.com/r/EngineeringResumes/wiki/index/. [Accessed Nov. 19, 2026].
-
-
-
-[word count: 315]
+[word count: 618]
