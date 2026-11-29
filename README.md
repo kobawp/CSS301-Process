@@ -19,15 +19,15 @@
 
 ## Purpose
 
-Landing an entry-level Printed Circuit Board (PCB) design role takes more than passing standard electrical engineering classes, because hiring managers expect hands-on layout experience and familiarity with manufacturing workflows before graduation. Following these best practices helps you build real hardware skills alongside your UW Bothell coursework so you graduate ready to compete for entry-level board design positions. This plan walks through timing your upper-division electives, learning Electronic Design Automation (EDA) tools, documenting personal board projects, and tailoring your resume for hardware recruiters.
+Landing an entry-level Printed Circuit Board (PCB) design role takes more than passing standard electrical engineering classes. Hiring managers and recruiters prefer hands-on experience and familiarity with manufacturing workflows before graduation. Following these best practices helps you build real hardware skills alongside your UW Bothell coursework so you graduate ready to compete for entry-level board design positions. This plan walks you through timing your electives during Junior and Senior year, learning Electronic Design Automation (EDA) tools, documenting personal projects, and optimizing your resume for recruiters.
 
 ---
 
 ## Selecting Upper-Division Electrical Engineering Electives
 
-UW Bothell offers specialized upper-division electives in embedded systems, power electronics, and radio-frequency design only once per academic year, and each relies on specific junior-level prerequisites[^1]. Hardware engineering teams look for graduates who understand switching power supplies, high-speed signal routing, and microcontroller interfacing rather than basic circuit theory alone.
+UW Bothell offers specialized electives in embedded systems, power electronics, and radio-frequency design only once per academic year. Each of them relies on specific junior-level prerequisites[^1]. Hardware engineering teams look for graduates who understand switching power supplies, high-speed signal routing, and microcontroller interfacing rather than basic circuit theory alone.
 
-Map out quarter-specific electives two to three quarters ahead to avoid missing single-quarter offerings. For example, finishing B EE 332 and B EE 361 during junior year unlocks fall- or winter-only courses like B EE 425 (Microprocessor System Design) and B EE 454 (Power Electronics)[^1], which teach the voltage regulation and signal integrity concepts used on real multi-layer boards.
+Plan out quarter-specific electives two to three quarters ahead to avoid missing single-quarter offerings. For example, finishing B EE 332 and B EE 361 during your junior year unlocks fall- or winter-only courses like B EE 425 (Microprocessor System Design) and B EE 450 (Power Electronics)[^1]. These courses teach you the power regulation and signal integrity concepts which are used on almost every circuit board. 
 
 Figure 1 maps out the multi-quarter prerequisite chain for these limited-offering UWB electives alongside your software and hardware build milestones so you can schedule classes without delaying your senior capstone.
 
