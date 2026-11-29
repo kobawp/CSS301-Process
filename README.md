@@ -38,25 +38,26 @@ Figure 1 maps out the multi-quarter prerequisite chain for these limited-offerin
 
 ## Mastering PCB Design Software
 
-Engineering teams use EDA software to turn circuit schematics into verified manufacturing files, and most job descriptions filter applicants by specific tool experience. Companies expect entry-level designers to handle schematic capture, footprint creation, and Design Rule Checks (DRC) without needing basic software training on the job.
+Engineering teams use EDA software to turn circuit schematics into verified manufacturing files. Most job descriptions filter applicants by specific tool experience. Companies expect entry-level PCB designers to handle schematic capture, footprint creation, and Design Rule Checks (DRC) without needing basic software training on the job.
 
-Complete structured EDA training modules to build fluency in both open-source and commercial layout tools. For instance, working through the [LearnTube KiCad PCB Design Course](https://learntube.ai/learn/course/pcb-design-using-kicad)[^2] builds strong schematic-to-layout habits, while practicing in Altium Designer gives you experience with the multi-layer routing and Gerber export workflows common in industry.
+Complete structured EDA training modules to build proficiency in both open-source and commercial layout EDA tools. For instance, working through the [LearnTube KiCad PCB Design Course](https://learntube.ai/learn/course/pcb-design-using-kicad)[^2] builds strong schematic-to-layout skills, while practicing in Altium Designer builds experience with the multi-layer routing and Gerber export workflows that are common in the engineering industry. 
 
 ---
 
 ## Building a Version-Controlled Hardware Portfolio
 
-Hiring managers evaluate entry-level hardware applicants by looking at completed board designs instead of relying only on class lists. Public repositories that track schematic revisions, layout choices, and Bill of Materials (BOM) updates show recruiters that you follow professional revision control and hardware debugging habits.
+Hiring managers evaluate entry-level hardware applicants by looking at completed board designs instead of relying only on class lists. Public repositories that track schematic revisions, layout choices, and Bill of Materials (BOM) updates show recruiters that you know how to follow professional revision control and hardware debugging habits.
 
-Publish complete personal PCB projects on GitHub to show end-to-end board development. For example, uploading source schematics, 3D board renders, DRC logs, and oscilloscope test results for a custom two- or four-layer microcontroller board gives interviewers concrete proof of your layout skills.
+Publish complete personal PCB projects on GitHub to show end-to-end board development. For example, uploading source schematics, 3D board renders, DRC logs, and oscilloscope test results for a custom two- or four-layer microcontroller board gives interviewers concrete proof of manufacturable layout skills.
 
 ---
 
 ## Optimizing Your Engineering Resume
 
-Technical recruiters and Applicant Tracking Systems (ATS) scan resumes for specific hardware metrics, EDA software names, and lab testing skills rather than generic course titles. Dense paragraphs or vague class summaries hide your hands-on layout work during initial resume screening.
+Technical recruiters and Applicant Tracking Systems (ATS) scan resumes for specific hardware metrics, EDA software names, and lab testing skills rather than course titles. Dense paragraphs or vague class summaries hide your hands-on layout work during initial resume screening.
 
-Format your resume using a clean, single-column technical layout that highlights measurable hardware results. For instance, following the [r/EngineeringResumes Wiki](https://www.reddit.com/r/EngineeringResumes/wiki/index/)[^3] guidelines helps present specific project details—such as layer counts, voltage rails, and impedance targets—alongside dedicated listings for KiCad, Altium Designer, and lab equipment like oscilloscopes.
+Structure a one-page, single-column technical resume using the [r/EngineeringResumes Wiki](https://www.reddit.com/r/EngineeringResumes/wiki/index/)[^3] guidelines to quantify hardware outcomes with the STAR or XYZ bullet method. For example, replace vague class descriptions with specific project bullets, such as routing a four-layer STM32 board in Altium Designer with 50-ohm controlled impedance traces, while leaving out summary statements and placing dedicated Skills and Projects sections above Education.
+
 
 ---
 
